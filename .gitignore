@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (adjust if you want to version them)
+*.xlsm
+*.xlsx
+*.csv
+!sample_data.csv
+
+# Prophet / cmdstanpy build artifacts
+stan_model/
+.cmdstanpy/
+
+# Logs
+*.log
+
+# OS / Editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Plot artifacts
+*.png
+*.pdf
+
+# Environment / dependency metadata
+.env
+*.env
